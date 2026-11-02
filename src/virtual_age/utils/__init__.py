@@ -1,0 +1,1 @@
+"""Utilitários públicos da biblioteca."""

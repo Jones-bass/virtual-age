@@ -1,10 +1,30 @@
-# Environments
+# Secrets and environments
 .env
-.venv
-.env.exemplo
-env/
+.env.*
+!.env.example
+.venv/
 venv/
+env/
 ENV/
-env.bak/
-venv.bak/
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+build/
+dist/
+
+# Generated data (review before committing)
+debug_*.json
+*.xlsx
+*.xls
+*.csv
+*.log
+
+# OS / IDE
 .DS_Store
+.idea/
+.vscode/
