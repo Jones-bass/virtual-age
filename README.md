@@ -22,6 +22,8 @@ pip install -r requirements.txt
 
 ```bash Rodar
 python Vendas+Tri/Vendas/Geral/api.py
+
+python sync.py vendedores
 ```
 
 ## Configuração
